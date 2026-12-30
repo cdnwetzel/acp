@@ -1,5 +1,7 @@
 # Autonomous Coding Pipeline (ACP)
 
+> **Status (2026-12-29):** decision-pending. The acp-vs-dx authority relationship is unruled; see the PROPOSED contract series in this repo.
+
 Deterministic orchestrator, LLM-as-worker. One developer + one agent = two-person team.
 
 Lifecycle gates: INTAKE -> PLAN -> CODE -> REVIEW -> TEST -> VERIFY -> VALIDATE
